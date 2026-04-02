@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "lib": ["ES2017","DOM"],
+    "module": "CommonJS",
+    "strict": true,
+    "outDir": "./dist"
+  },
+  "extends": "@tsconfig/node22/tsconfig.json"
+}
